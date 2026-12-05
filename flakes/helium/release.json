@@ -1,8 +1,8 @@
 {
-  "tag": "0.22.6.1",
-  "version": "0.22.6.1",
+  "tag": "0.22.7.1",
+  "version": "0.22.7.1",
   "sha256": {
-    "amd64": "712e6179719474e86b23e5d74e52d81b4bd7564500f28dd1ca24ce6f387cbebc",
-    "arm64": "2a5bf01b8f3c63adaa061b99e2a48a30052fe52e23767229185a23114985e455"
+    "amd64": "2b44ed07bb2e54ecfad61abbcdf1bf70662eec09b9199d55125456c24dbbcc75",
+    "arm64": "6f1da533da7b4cc463929152f69e702177c57ecd7978767b0a561b15c7cb7261"
   }
 }
