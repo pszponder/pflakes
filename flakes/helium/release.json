@@ -1,8 +1,8 @@
 {
-  "tag": "0.23.3.1",
-  "version": "0.23.3.1",
+  "tag": "0.23.4.1",
+  "version": "0.23.4.1",
   "sha256": {
-    "amd64": "333de7b504822c0ed7e6e983716770d1eea681221aaf3f154d2e6d2635995fca",
-    "arm64": "cae2c66ee4de2a872af9ee5022ea2deeb9d1ad241c0c6d92d96f160380b82a0c"
+    "amd64": "ef912320c6db0b86cdf8911051295872093f9dd3875edcce5c8b93799c95da4d",
+    "arm64": "40527e72c29ba5f4e4e2612a8dc1fd83d8822d14a25696946e839bfacaa91552"
   }
 }
